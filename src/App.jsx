@@ -32,6 +32,7 @@ const MonitoraAI = lazy(() => import('./pages/MonitoraAI'));
 const Opcoes = lazy(() => import('./pages/Opcoes'));
 const Estrategias = lazy(() => import('./pages/Estrategias'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const Backup = lazy(() => import('./pages/Backup'));
 import Layout from './components/Layout';
 
 const PageLoader = () => (
@@ -78,6 +79,7 @@ const AuthenticatedApp = () => {
           <Route path="/perfil/:userId" element={<PerfilUsuario />} />
           <Route path="/painel" element={<Painel />} />
           <Route path="/configuracoes" element={<Configuracoes />} />
+          <Route path="/backup" element={<Backup />} />
           <Route path="/irpf" element={<IRPF />} />
           <Route path="/rolagem" element={<Rolagem />} />
           <Route path="/opcoes" element={<Opcoes />} />

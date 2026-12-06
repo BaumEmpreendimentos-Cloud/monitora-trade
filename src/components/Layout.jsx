@@ -41,6 +41,7 @@ const PAGE_TITLES = {
   '/painel': 'Painel',
   '/assinatura': 'Premium',
   '/configuracoes': 'Configurações',
+  '/backup': 'Backup dos dados',
   '/irpf': 'Imposto de Renda',
   '/rolagem': 'Painel de Rolagem',
   '/opcoes': 'Simulador',

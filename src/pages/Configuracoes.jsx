@@ -5,7 +5,7 @@ import { base44 } from '@/api/base44Client';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from '@/components/ui/dialog';
-import { Trash2, User, Crown, Calendar, Bell, Share2 } from 'lucide-react';
+import { Trash2, User, Crown, Calendar, Bell, Share2, Database } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
@@ -146,6 +146,16 @@ export default function Configuracoes() {
         </Card>
 
         <CarouselTickersCard />
+
+        <Card>
+          <CardHeader><CardTitle className="flex items-center gap-2"><Database className="w-5 h-5" /> Backup dos dados</CardTitle></CardHeader>
+          <CardContent className="space-y-3">
+            <p className="text-sm text-muted-foreground">Exporte uma cópia completa das suas operações, análises e preferências em um arquivo, e restaure quando precisar.</p>
+            <Button variant="outline" className="min-h-[44px]" onClick={() => navigate('/backup')}>
+              <Database className="w-4 h-4 mr-2" /> Abrir backup
+            </Button>
+          </CardContent>
+        </Card>
 
         <Card className="border-destructive/50">
           <CardHeader><CardTitle className="text-destructive">Zona de Perigo</CardTitle></CardHeader>
